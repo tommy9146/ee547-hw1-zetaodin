@@ -1,0 +1,14 @@
+[
+  {
+    "url": "http://example.com",
+    "status": 200,
+    "bytes": 1256,
+    "elapsed_ms": 164
+  },
+  {
+    "url": "https://www.iana.org/domains/reserved",
+    "status": 200,
+    "bytes": 10768,
+    "elapsed_ms": 119
+  }
+]

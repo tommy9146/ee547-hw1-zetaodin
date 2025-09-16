@@ -1,0 +1,74 @@
+[
+  {
+    "url": "http://httpbin.org/status/200",
+    "status_code": 200,
+    "response_time_ms": 171.73762500000578,
+    "content_length": 0,
+    "word_count": 0,
+    "timestamp": "2025-09-16T01:24:31.726269Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/delay/2",
+    "status_code": 200,
+    "response_time_ms": 2381.882834999999,
+    "content_length": 326,
+    "word_count": null,
+    "timestamp": "2025-09-16T01:24:31.898014Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/status/404",
+    "status_code": 404,
+    "response_time_ms": 700.1780420000046,
+    "content_length": 0,
+    "word_count": 0,
+    "timestamp": "2025-09-16T01:24:34.279925Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/json",
+    "status_code": 200,
+    "response_time_ms": 145.12058300000774,
+    "content_length": 429,
+    "word_count": null,
+    "timestamp": "2025-09-16T01:24:34.980113Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/html",
+    "status_code": 200,
+    "response_time_ms": 146.83858399999394,
+    "content_length": 3741,
+    "word_count": 638,
+    "timestamp": "2025-09-16T01:24:35.125245Z",
+    "error": null
+  },
+  {
+    "url": "https://www.example.com",
+    "status_code": 200,
+    "response_time_ms": 104.55166700000973,
+    "content_length": 1256,
+    "word_count": 158,
+    "timestamp": "2025-09-16T01:24:35.272102Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/status/500",
+    "status_code": 500,
+    "response_time_ms": 1038.7706679999978,
+    "content_length": 0,
+    "word_count": 0,
+    "timestamp": "2025-09-16T01:24:35.376666Z",
+    "error": null
+  },
+  {
+    "url": "http://invalid.url.that.does.not.exist.com",
+    "status_code": null,
+    "response_time_ms": 60.304583000004186,
+    "content_length": 0,
+    "word_count": null,
+    "timestamp": "2025-09-16T01:24:36.415475Z",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  }
+]

@@ -1,0 +1,149 @@
+WARNING:root:[2025-09-15T11:38:24.655483Z] Query 'machine learning' failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:26.659258Z] Query 'machine learning' failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:28.664723Z] Query 'machine learning' failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:38:30.667017Z] Query 'machine learning' failed completely after retries.
+WARNING:root:[2025-09-15T11:38:30.668247Z] Query 'graph theory' failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:32.670889Z] Query 'graph theory' failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:34.673786Z] Query 'graph theory' failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:38:36.681122Z] Query 'graph theory' failed completely after retries.
+WARNING:root:[2025-09-15T11:38:36.682348Z] Query 'deep learning' failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:38.685672Z] Query 'deep learning' failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:40.688886Z] Query 'deep learning' failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:38:42.690570Z] Query 'deep learning' failed completely after retries.
+WARNING:root:[2025-09-15T11:38:42.691162Z] Query 'natural language processing' failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:44.697563Z] Query 'natural language processing' failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:38:46.704764Z] Query 'natural language processing' failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:38:48.711280Z] Query 'natural language processing' failed completely after retries.
+WARNING:root:[2025-09-15T11:56:55.670938Z] Query 'machine learning' failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:56:57.676056Z] Query 'machine learning' failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:56:59.679111Z] Query 'machine learning' failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:57:01.684070Z] Query 'machine learning' failed completely after retries.
+WARNING:root:[2025-09-15T11:57:01.685542Z] Query 'deep learning' failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:03.688241Z] Query 'deep learning' failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:05.690557Z] Query 'deep learning' failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:57:07.692022Z] Query 'deep learning' failed completely after retries.
+WARNING:root:[2025-09-15T11:57:07.693594Z] Query 'graph theory' failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:09.699406Z] Query 'graph theory' failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:11.704486Z] Query 'graph theory' failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:57:13.709008Z] Query 'graph theory' failed completely after retries.
+WARNING:root:[2025-09-15T11:57:13.710198Z] Query 'quantum computing' failed: URL can't contain control characters. '/api/query?search_query=quantum computing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:15.715359Z] Query 'quantum computing' failed: URL can't contain control characters. '/api/query?search_query=quantum computing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:17.722025Z] Query 'quantum computing' failed: URL can't contain control characters. '/api/query?search_query=quantum computing&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:57:19.728648Z] Query 'quantum computing' failed completely after retries.
+WARNING:root:[2025-09-15T11:57:19.730253Z] Query 'natural language processing' failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:21.734348Z] Query 'natural language processing' failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:23.737142Z] Query 'natural language processing' failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:57:25.740669Z] Query 'natural language processing' failed completely after retries.
+WARNING:root:[2025-09-15T11:57:25.741572Z] Query 'computer vision' failed: URL can't contain control characters. '/api/query?search_query=computer vision&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:27.747793Z] Query 'computer vision' failed: URL can't contain control characters. '/api/query?search_query=computer vision&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T11:57:29.750410Z] Query 'computer vision' failed: URL can't contain control characters. '/api/query?search_query=computer vision&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T11:57:31.756423Z] Query 'computer vision' failed completely after retries.
+WARNING:root:[2025-09-15T12:15:21.272117Z] Query 'machine learning' attempt 1 failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:24.278619Z] Query 'machine learning' attempt 2 failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:27.286170Z] Query 'machine learning' attempt 3 failed: URL can't contain control characters. '/api/query?search_query=machine learning&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T12:15:30.293072Z] Query 'machine learning' failed completely after retries.
+WARNING:root:[2025-09-15T12:15:30.294481Z] Query 'deep learning' attempt 1 failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:33.299612Z] Query 'deep learning' attempt 2 failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:36.303946Z] Query 'deep learning' attempt 3 failed: URL can't contain control characters. '/api/query?search_query=deep learning&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T12:15:39.305582Z] Query 'deep learning' failed completely after retries.
+WARNING:root:[2025-09-15T12:15:39.306709Z] Query 'graph theory' attempt 1 failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:42.309688Z] Query 'graph theory' attempt 2 failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:45.314474Z] Query 'graph theory' attempt 3 failed: URL can't contain control characters. '/api/query?search_query=graph theory&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T12:15:48.321092Z] Query 'graph theory' failed completely after retries.
+WARNING:root:[2025-09-15T12:15:48.322318Z] Query 'quantum computing' attempt 1 failed: URL can't contain control characters. '/api/query?search_query=quantum computing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:51.327776Z] Query 'quantum computing' attempt 2 failed: URL can't contain control characters. '/api/query?search_query=quantum computing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:15:54.329550Z] Query 'quantum computing' attempt 3 failed: URL can't contain control characters. '/api/query?search_query=quantum computing&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T12:15:57.334024Z] Query 'quantum computing' failed completely after retries.
+WARNING:root:[2025-09-15T12:15:57.334945Z] Query 'natural language processing' attempt 1 failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:16:00.336831Z] Query 'natural language processing' attempt 2 failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:16:03.338830Z] Query 'natural language processing' attempt 3 failed: URL can't contain control characters. '/api/query?search_query=natural language processing&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T12:16:06.345072Z] Query 'natural language processing' failed completely after retries.
+WARNING:root:[2025-09-15T12:16:06.346175Z] Query 'computer vision' attempt 1 failed: URL can't contain control characters. '/api/query?search_query=computer vision&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:16:09.349454Z] Query 'computer vision' attempt 2 failed: URL can't contain control characters. '/api/query?search_query=computer vision&max_results=5' (found at least ' ')
+WARNING:root:[2025-09-15T12:16:12.353096Z] Query 'computer vision' attempt 3 failed: URL can't contain control characters. '/api/query?search_query=computer vision&max_results=5' (found at least ' ')
+ERROR:root:[2025-09-15T12:16:15.355006Z] Query 'computer vision' failed completely after retries.
+INFO:root:[2025-09-15T12:30:14.763801Z] Query 'machine learning' parsed papers: 5
+INFO:root:[2025-09-15T12:30:18.209268Z] Query 'deep learning' parsed papers: 5
+INFO:root:[2025-09-15T12:30:21.566502Z] Query 'graph theory' parsed papers: 5
+INFO:root:[2025-09-15T12:30:24.904909Z] Query 'quantum computing' parsed papers: 5
+INFO:root:[2025-09-15T12:30:28.248964Z] Query 'natural language processing' parsed papers: 5
+INFO:root:[2025-09-15T12:30:31.618777Z] Query 'computer vision' parsed papers: 5
+INFO:root:[2025-09-15T12:51:00.465139Z] Query 'machine learning' parsed papers: 5
+INFO:root:[2025-09-15T12:51:03.551790Z] Query 'deep learning' parsed papers: 5
+INFO:root:[2025-09-15T12:51:06.634630Z] Query 'graph theory' parsed papers: 5
+INFO:root:[2025-09-15T12:51:09.722750Z] Query 'quantum computing' parsed papers: 5
+INFO:root:[2025-09-15T12:51:12.810801Z] Query 'natural language processing' parsed papers: 5
+INFO:root:[2025-09-15T12:51:15.886677Z] Query 'computer vision' parsed papers: 5
+INFO:root:[2025-09-15T13:02:14.993217Z] Starting ArXiv query: machine learning
+INFO:root:[2025-09-15T13:02:15.124022Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-15T13:02:15.124145Z] Processing paper: http://arxiv.org/abs/1909.03550v1
+INFO:root:[2025-09-15T13:02:15.124258Z] Processing paper: http://arxiv.org/abs/1811.04422v1
+INFO:root:[2025-09-15T13:02:15.124345Z] Processing paper: http://arxiv.org/abs/1707.04849v1
+INFO:root:[2025-09-15T13:02:15.124408Z] Processing paper: http://arxiv.org/abs/1909.09246v1
+INFO:root:[2025-09-15T13:02:15.124499Z] Processing paper: http://arxiv.org/abs/2301.09753v1
+INFO:root:[2025-09-15T13:02:18.125799Z] Starting ArXiv query: deep learning
+INFO:root:[2025-09-15T13:02:18.213395Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-15T13:02:18.213655Z] Processing paper: http://arxiv.org/abs/1805.08355v1
+INFO:root:[2025-09-15T13:02:18.213950Z] Processing paper: http://arxiv.org/abs/1806.01756v1
+INFO:root:[2025-09-15T13:02:18.214124Z] Processing paper: http://arxiv.org/abs/1908.02130v1
+INFO:root:[2025-09-15T13:02:18.214235Z] Processing paper: http://arxiv.org/abs/1812.05448v4
+INFO:root:[2025-09-15T13:02:18.214402Z] Processing paper: http://arxiv.org/abs/1901.02354v2
+INFO:root:[2025-09-15T13:02:21.218190Z] Starting ArXiv query: graph theory
+INFO:root:[2025-09-15T13:02:21.299098Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-15T13:02:21.299375Z] Processing paper: http://arxiv.org/abs/2503.15165v1
+INFO:root:[2025-09-15T13:02:21.299574Z] Processing paper: http://arxiv.org/abs/1506.05059v1
+INFO:root:[2025-09-15T13:02:21.299778Z] Processing paper: http://arxiv.org/abs/1808.03490v1
+INFO:root:[2025-09-15T13:02:21.299924Z] Processing paper: http://arxiv.org/abs/2508.20825v1
+INFO:root:[2025-09-15T13:02:21.300099Z] Processing paper: http://arxiv.org/abs/1503.05432v2
+INFO:root:[2025-09-15T13:02:24.301583Z] Starting ArXiv query: quantum computing
+INFO:root:[2025-09-15T13:02:24.390866Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-15T13:02:24.391064Z] Processing paper: http://arxiv.org/abs/2208.00733v1
+INFO:root:[2025-09-15T13:02:24.391259Z] Processing paper: http://arxiv.org/abs/quant-ph/0003151v1
+INFO:root:[2025-09-15T13:02:24.391403Z] Processing paper: http://arxiv.org/abs/1311.4939v1
+INFO:root:[2025-09-15T13:02:24.391564Z] Processing paper: http://arxiv.org/abs/1210.0736v1
+INFO:root:[2025-09-15T13:02:24.391816Z] Processing paper: http://arxiv.org/abs/1610.02500v1
+INFO:root:[2025-09-15T13:02:27.398002Z] Starting ArXiv query: natural language processing
+INFO:root:[2025-09-15T13:02:27.490900Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-15T13:02:27.491122Z] Processing paper: http://arxiv.org/abs/1608.04434v1
+INFO:root:[2025-09-15T13:02:27.491345Z] Processing paper: http://arxiv.org/abs/2503.02435v1
+INFO:root:[2025-09-15T13:02:27.491621Z] Processing paper: http://arxiv.org/abs/2202.07138v2
+INFO:root:[2025-09-15T13:02:27.491862Z] Processing paper: http://arxiv.org/abs/1906.11608v2
+INFO:root:[2025-09-15T13:02:27.491994Z] Processing paper: http://arxiv.org/abs/2503.16728v2
+INFO:root:[2025-09-15T13:02:30.495235Z] Starting ArXiv query: computer vision
+INFO:root:[2025-09-15T13:02:30.583540Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-15T13:02:30.583802Z] Processing paper: http://arxiv.org/abs/1905.07844v1
+INFO:root:[2025-09-15T13:02:30.584104Z] Processing paper: http://arxiv.org/abs/1310.0319v3
+INFO:root:[2025-09-15T13:02:30.584353Z] Processing paper: http://arxiv.org/abs/1707.03720v1
+INFO:root:[2025-09-15T13:02:30.584536Z] Processing paper: http://arxiv.org/abs/1910.13796v1
+INFO:root:[2025-09-15T13:02:30.584806Z] Processing paper: http://arxiv.org/abs/1808.03998v1
+INFO:root:[2025-09-15T13:02:30.599620Z] Completed processing: 30 papers in 15.61 seconds
+INFO:root:[2025-09-16T01:08:33.269092Z] Starting ArXiv query: machine learning
+INFO:root:[2025-09-16T01:08:33.685459Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-16T01:08:33.685993Z] Processing paper: http://arxiv.org/abs/1909.03550v1
+INFO:root:[2025-09-16T01:08:33.686227Z] Processing paper: http://arxiv.org/abs/1811.04422v1
+INFO:root:[2025-09-16T01:08:33.686426Z] Processing paper: http://arxiv.org/abs/1707.04849v1
+INFO:root:[2025-09-16T01:08:33.686592Z] Processing paper: http://arxiv.org/abs/1909.09246v1
+INFO:root:[2025-09-16T01:08:33.686788Z] Processing paper: http://arxiv.org/abs/2301.09753v1
+INFO:root:[2025-09-16T01:08:36.689369Z] Starting ArXiv query: deep learning
+INFO:root:[2025-09-16T01:08:37.046688Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-16T01:08:37.047106Z] Processing paper: http://arxiv.org/abs/1805.08355v1
+INFO:root:[2025-09-16T01:08:37.047452Z] Processing paper: http://arxiv.org/abs/1806.01756v1
+INFO:root:[2025-09-16T01:08:37.047649Z] Processing paper: http://arxiv.org/abs/1908.02130v1
+INFO:root:[2025-09-16T01:08:37.047780Z] Processing paper: http://arxiv.org/abs/1812.05448v4
+INFO:root:[2025-09-16T01:08:37.048042Z] Processing paper: http://arxiv.org/abs/1901.02354v2
+INFO:root:[2025-09-16T01:08:37.059624Z] Completed processing: 10 papers in 3.79 seconds
+INFO:root:[2025-09-16T01:25:54.881713Z] Starting ArXiv query: machine learning
+INFO:root:[2025-09-16T01:25:55.150900Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-16T01:25:55.151141Z] Processing paper: http://arxiv.org/abs/1909.03550v1
+INFO:root:[2025-09-16T01:25:55.151360Z] Processing paper: http://arxiv.org/abs/1811.04422v1
+INFO:root:[2025-09-16T01:25:55.151628Z] Processing paper: http://arxiv.org/abs/1707.04849v1
+INFO:root:[2025-09-16T01:25:55.151801Z] Processing paper: http://arxiv.org/abs/1909.09246v1
+INFO:root:[2025-09-16T01:25:55.152024Z] Processing paper: http://arxiv.org/abs/2301.09753v1
+INFO:root:[2025-09-16T01:25:58.153067Z] Starting ArXiv query: deep learning
+INFO:root:[2025-09-16T01:25:58.237608Z] Fetched 5 results from ArXiv API
+INFO:root:[2025-09-16T01:25:58.237804Z] Processing paper: http://arxiv.org/abs/1805.08355v1
+INFO:root:[2025-09-16T01:25:58.238089Z] Processing paper: http://arxiv.org/abs/1806.01756v1
+INFO:root:[2025-09-16T01:25:58.238299Z] Processing paper: http://arxiv.org/abs/1908.02130v1
+INFO:root:[2025-09-16T01:25:58.238458Z] Processing paper: http://arxiv.org/abs/1812.05448v4
+INFO:root:[2025-09-16T01:25:58.238644Z] Processing paper: http://arxiv.org/abs/1901.02354v2
+INFO:root:[2025-09-16T01:25:58.248348Z] Completed processing: 10 papers in 3.37 seconds

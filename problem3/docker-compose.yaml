@@ -1,0 +1,19 @@
+version: "3.9"
+services:
+  fetcher:
+    build: ./fetcher
+    volumes:
+      - ./shared:/shared
+      - ./test_urls.txt:/app/urls.txt:ro
+  processor:
+    build: ./processor
+    volumes:
+      - ./shared:/shared
+    depends_on:
+      - fetcher
+  analyzer:
+    build: ./analyzer
+    volumes:
+      - ./shared:/shared
+    depends_on:
+      - processor

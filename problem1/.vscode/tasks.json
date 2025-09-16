@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Docker (Problem1)",
+      "type": "shell",
+      "command": "./build.sh",
+      "options": { "cwd": "${workspaceFolder}" }
+    },
+    {
+      "label": "Run Docker (Problem1)",
+      "type": "shell",
+      "command": "./run.sh test_urls.txt output",
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "Build Docker (Problem1)"
+    }
+  ]
+}
